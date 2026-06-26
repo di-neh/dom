@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ToDo App</title>
+    <link rel="stylesheet" href="todo.css">
+    <script src="todo.js" defer></script>
+</head>
+<body>
+    <div class="wrapper">
+        <h1>TODO LIST</h1>
+        <div class="control-panel">
+            <div class="control-input">
+                <img src="find-svgrepo-com%20(1).svg" width="20" height="20">
+                <input type="text" id="search-input" class="control-input__input" placeholder="Search note...">
+            </div>
+            <div>
+                <select class="filter-select" id="filter-select">
+                    <option value="all">ALL</option>
+                    <option value="complete">Complete</option>
+                    <option value="incomplete">Incomplete</option>
+                </select>
+            </div>
+            <button class="clear-button filter-select" id="clear-button">Очистить всё</button>
+        </div>
+        <ul class="todo-list" id="todo-list"></ul>
+        <div class="modal-wrapper" id="modal">
+            <div class="modal">
+                <div>
+                    <h2>NEW NOTE</h2>
+                    <div class="control-input" >
+                        <input type="text" id="todo-text" class="control-input__input" placeholder="New note...">
+                    </div>
+                </div>
+                <div class="modal__actions">
+                    <button class="btn btn--cancel" id="cancel-button">CANCEL</button>
+                    <button class="btn btn--apply" id="add-button">APPLY</button>
+                </div>
+            </div>
+        </div>
+
+        <button class="add-button" id="modal-button">+</button>
+    </div>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="form.css">
+    <script src="form.js" defer></script>
+</head>
+<body>
+<form class="card" novalidate>
+    <h1 class="card__title">Contact Us</h1>
+
+    <div class="row">
+        <div class="field">
+            <label for="first-name">First Name <span class="req">*</span></label>
+            <input type="text" id="first-name" name="first-name">
+            <span class="error"></span>
+        </div>
+        <div class="field">
+            <label for="last-name">Last Name <span class="req">*</span></label>
+            <input type="text" id="last-name" name="last-name">
+            <span class="error"></span>
+        </div>
+    </div>
+
+    <div class="field">
+        <label for="email">Email Address <span class="req">*</span></label>
+        <input type="email" id="email" name="email">
+        <span class="error"></span>
+    </div>
+
+    <div class="field">
+        <span class="field__label">Query Type <span class="req">*</span></span>
+        <div class="row">
+            <label class="radio">
+                <input type="radio" name="queryType" value="1">
+                <span>General Enquiry</span>
+            </label>
+            <label class="radio">
+                <input type="radio" name="queryType" value="2">
+                <span>Support Request</span>
+            </label>
+        </div>
+        <span class="error"></span>
+    </div>
+
+    <div class="field">
+        <label for="message">Message <span class="req">*</span></label>
+        <textarea id="message" name="message" rows="3"></textarea>
+        <span class="error"></span>
+    </div>
+
+    <label class="consent">
+        <input type="checkbox" name="consent">
+        <span>I consent to being contacted by the team <span class="req">*</span></span>
+        <span class="error"></span>
+    </label>
+
+    <button type="submit" class="submit">Submit</button>
+</form>
+</body>
+</html>

@@ -1,0 +1,152 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --green-200: #E0F1E8;
+    --green-600: #0C7D69;
+    --grey-500: #86A2A5;
+    --grey-900: #2A4144;
+    --border: #86A2A5;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background-color: var(--green-200);
+    font-family: "Karla", -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    color: var(--grey-900);
+}
+
+.card {
+    width: 100%;
+    max-width: 640px;
+    padding: 40px;
+    background: #FFFFFF;
+    border-radius: 16px;
+}
+
+.card__title {
+    font-size: 28px;
+    margin-bottom: 28px;
+}
+
+.req {
+    color: var(--green-600);
+}
+
+.field {
+    margin-bottom: 22px;
+}
+
+.row {
+    display: flex;
+    gap: 16px;
+}
+
+.row .field {
+    flex: 1;
+    margin-bottom: 0;
+}
+
+label,
+.field__label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 12px 20px;
+    font: inherit;
+    color: var(--grey-900);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+    cursor: text;
+}
+
+input:hover,
+textarea:hover {
+    border-color: var(--green-600);
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--green-600);
+}
+
+.radio {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0;
+    padding: 12px 20px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.radio:hover {
+    border-color: var(--green-600);
+}
+
+.radio:has(input:checked) {
+    border-color: var(--green-600);
+    background: var(--green-200);
+}
+
+.radio input {
+    accent-color: var(--green-600);
+    width: 18px;
+    height: 18px;
+}
+
+.consent {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: 30px 0;
+    cursor: pointer;
+}
+
+.consent input {
+    accent-color: var(--green-600);
+    width: 18px;
+    height: 18px;
+}
+
+.submit {
+    width: 100%;
+    padding: 16px;
+    font: inherit;
+    font-weight: 700;
+    color: #FFFFFF;
+    background: var(--green-600);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.submit:hover {
+    background: #063f33;
+}
+
+.error {
+    color: red;
+}
